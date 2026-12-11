@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adsoar-ai/adsoar-mcp",
+  "title": "ADSoar Competitor Ads MCP",
+  "description": "Remote read-only competitor ads MCP server for public Meta, TikTok, Google Ads Transparency Center, and LinkedIn ad libraries.",
+  "repository": {
+    "url": "https://github.com/adsoar-ai/adsoar-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://adsoar.ai/mcp"
+    }
+  ]
+}
