@@ -1,5 +1,7 @@
 # ADSoar Competitor Ads MCP
 
+[![ADSoar MCP connector](https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp)
+
 A hosted, remote Model Context Protocol (MCP) server for researching competitors' public ads inside **Claude**, the **Codex desktop app**, **Claude Code**, **Codex CLI**, **Cursor**, and other remote MCP clients.
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://adsoar.ai/mcp`
@@ -74,3 +76,10 @@ Copy any workflow from the [`prompts/`](./prompts/) directory directly into Clau
 ## Legal & Policies
 
 - [Terms of Service](https://adsoar.ai/terms-of-service) · [Privacy Policy](https://adsoar.ai/privacy-policy) · [Refund Policy](https://adsoar.ai/refund) · [DMCA](https://adsoar.ai/dmca) · [Contact](https://adsoar.ai/contact)
+
+## Glama MCP Listing
+
+Browse ADSoar's tool definitions, quality score, and endpoint health on Glama, or test the server in your browser with MCP Inspector:
+
+- **Glama Connector**: [https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp](https://glama.ai/mcp/connectors/io.github.adsoar-ai/adsoar-mcp)
+- **Glama Server Page**: [https://glama.ai/mcp/servers/adsoar-ai/adsoar-mcp](https://glama.ai/mcp/servers/adsoar-ai/adsoar-mcp)
